@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KL Aesthetics | VIP Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+/* INTRO */
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    animation: fadeOut 2s ease 3s forwards;
+}
+
+#intro img {
+    width: 200px;
+    animation: luxuryGlow 2s ease forwards;
+}
+
+@keyframes luxuryGlow {
+    0% {opacity:0; transform: scale(0.8);} 
+    50% {opacity:1; transform: scale(1.05);} 
+    100% {transform: scale(1);} 
+}
+
+@keyframes fadeOut {
+    to {opacity:0; visibility:hidden;}
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(15px);
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+header img {
+    height: 50px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,1)), url('foto.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 70px;
+    animation: fadeUp 1.5s ease;
+}
+
+.hero p {
+    opacity: 0.8;
+}
+
+@keyframes fadeUp {
+    from {opacity:0; transform: translateY(40px);} 
+    to {opacity:1; transform: translateY(0);} 
+}
+
+.btn {
+    background: linear-gradient(45deg, #D4AF37, #f5e6a3);
+    color: black;
+    padding: 15px 35px;
+    border-radius: 50px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    transition: all 0.4s ease;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(212,175,55,0.6);
+}
+
+/* PARALLAX SECTIONS */
+.parallax {
+    height: 60vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+}
+
+/* SECTIONS */
+.section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    margin: 20px;
+    padding: 30px;
+    width: 280px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 50px rgba(212,175,55,0.2);
+}
+
+/* BEFORE AFTER */
+.before-after img {
+    width: 300px;
+    margin: 15px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.before-after img:hover {
+    transform: scale(1.08);
+}
+
+/* WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    padding: 18px;
+    border-radius: 50%;
+    font-size: 26px;
+    color: white;
+}
+
+footer {
+    background: black;
+    padding: 30px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+<img src="logo.png">
+</div>
+
+<header>
+<img src="logo.png">
+</header>
+
+<section class="hero">
+<div>
+<h1>KL AESTHETICS</h1>
+<p>Medicina estética de lujo · Resultados naturales</p>
+<a class="btn" href="https://wa.me/573118769151" target="_blank">Agendar VIP</a>
+</div>
+</section>
+
+<div class="parallax" style="background-image:url('foto.jpg')"></div>
+
+<section class="section">
+<h2>Servicios Exclusivos</h2>
+<div class="cards">
+<div class="card"><h3>Botox Premium</h3></div>
+<div class="card"><h3>Glow Skin</h3></div>
+<div class="card"><h3>Full Face VIP</h3></div>
+</div>
+</section>
+
+<section class="section">
+<h2>Resultados</h2>
+<div class="before-after">
+<img src="antes1.jpg">
+<img src="despues1.jpg">
+</div>
+</section>
+
+<section class="section">
+<h2>Reserva tu experiencia</h2>
+<a class="btn" href="https://wa.me/573118769151?text=Hola%20quiero%20mi%20cita%20VIP">Agendar ahora</a>
+</section>
+
+<footer>
+© 2026 KL Aesthetics · VIP Experience
+</footer>
+
+<a href="https://wa.me/573118769151" class="whatsapp">💬</a>
+
+</body>
+</html>
